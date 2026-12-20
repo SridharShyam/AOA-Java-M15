@@ -46,8 +46,8 @@ Otherwise, print "NO".
 ```java
 /*
 Program to implement Graph Coloring
-Developed by: HARIHARAN J
-Register Number: 212223240047
+Developed by: SHYAM S
+Register Number: 212223240156
 */
 
 import java.util.*;
